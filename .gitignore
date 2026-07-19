@@ -39,3 +39,14 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# APK / AAB outputs (build locally; do not commit)
+*.apk
+*.aab
+
+# Android build artifacts
+**/android/build/
+**/android/.gradle/
+*.dex
+*.class
+/build/
